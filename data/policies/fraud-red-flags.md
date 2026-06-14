@@ -1,0 +1,8 @@
+## Wire Transfer Red Flags
+Employees must scrutinize all outgoing and incoming wire transfers for potential red flags. High-risk indicators include: requests for transfers to high-risk jurisdictions, sudden large international transfers from accounts that typically only see local, small-dollar activity, and customers insisting on processing transfers unusually quickly or discreetly. If a customer provides vague or inconsistent reasons for a large wire transfer, or appears to be coached by an unseen third party, this is a significant red flag.
+
+## Loan Application Red Flags
+When processing loan applications, discrepancies in the provided information can indicate fraud. Watch for high loan amount requests coupled with irregular income, unverifiable employment, or recent, unexplained spikes in credit card usage. A major red flag is when a customer's stated income on the application drastically mismatches the regular direct deposits shown in their bank statements. If a customer is rushing the loan process and is indifferent to high interest rates or fees, further investigation is required.
+
+## Escalation vs Verification Guidelines
+If an employee identifies a red flag during a routine transaction or application, they must choose between verification and escalation. If the red flag involves a simple clerical error or missing minor information, the employee should first attempt to contact the customer directly to verify and correct the information. However, if there are indicators of serious fraud, structuring, or a blatant document mismatch that cannot be reasonably explained, the situation must be escalated immediately to the compliance department, and an STR may be required. Do not attempt to contact the customer to resolve suspected severe fraud.

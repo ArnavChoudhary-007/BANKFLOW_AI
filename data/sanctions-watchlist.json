@@ -1,0 +1,137 @@
+[
+  {
+    "id": "SDN-1042",
+    "name": "Vladimir Petrov",
+    "aliases": ["Vlad Petrov", "V. Petrow"],
+    "dob": "1978-03-14",
+    "nationality": "Republic of Veltoria",
+    "listType": "Fictional Consolidated Sanctions List",
+    "reason": "Asset freeze — illicit arms trafficking network"
+  },
+  {
+    "id": "SDN-2077",
+    "name": "Anatoly Petrov",
+    "aliases": [],
+    "dob": "1955-11-02",
+    "nationality": "Kestonia",
+    "listType": "Fictional Consolidated Sanctions List",
+    "reason": "Designated entity — sanctions evasion facilitation"
+  },
+  {
+    "id": "SDN-3001",
+    "name": "Elena Rostova",
+    "aliases": ["Elina Rostov", "E. Rostova"],
+    "dob": "1982-07-22",
+    "nationality": "Northern Adellia",
+    "listType": "Global Magnitsky List",
+    "reason": "Human rights abuses"
+  },
+  {
+    "id": "SDN-3002",
+    "name": "Marcus Vance",
+    "aliases": ["Marc Vance"],
+    "dob": "1970-01-15",
+    "nationality": "Republic of Veltoria",
+    "listType": "Terrorism Financing List",
+    "reason": "Financial support to extremist groups"
+  },
+  {
+    "id": "SDN-3003",
+    "name": "Chen Wei",
+    "aliases": ["Wei Chen", "C. Wei"],
+    "dob": "1965-09-08",
+    "nationality": "Zandaria",
+    "listType": "Fictional Consolidated Sanctions List",
+    "reason": "Proliferation of weapons of mass destruction"
+  },
+  {
+    "id": "SDN-3004",
+    "name": "Sarah Jenkins",
+    "aliases": [],
+    "dob": "1990-12-03",
+    "nationality": "Kestonia",
+    "listType": "Cybercrime Sanctions List",
+    "reason": "Ransomware syndicate operations"
+  },
+  {
+    "id": "SDN-3005",
+    "name": "Diego Alvarez",
+    "aliases": ["D. Alvarez"],
+    "dob": "1985-05-30",
+    "nationality": "San Marcos",
+    "listType": "Narcotics Trafficking List",
+    "reason": "Money laundering for cartels"
+  },
+  {
+    "id": "SDN-3006",
+    "name": "Amina Hassan",
+    "aliases": ["A. Hassan", "Mina Hassan"],
+    "dob": "1979-11-12",
+    "nationality": "Republic of Veltoria",
+    "listType": "Fictional Consolidated Sanctions List",
+    "reason": "Sanctions evasion network"
+  },
+  {
+    "id": "SDN-3007",
+    "name": "Igor Novikov",
+    "aliases": [],
+    "dob": "1960-04-25",
+    "nationality": "Northern Adellia",
+    "listType": "Global Magnitsky List",
+    "reason": "Corruption and state asset theft"
+  },
+  {
+    "id": "SDN-3008",
+    "name": "Luisa Rossi",
+    "aliases": ["L. Rossi"],
+    "dob": "1988-08-14",
+    "nationality": "Kestonia",
+    "listType": "Terrorism Financing List",
+    "reason": "Front company operator"
+  },
+  {
+    "id": "SDN-3009",
+    "name": "Hassan Al-Fayed",
+    "aliases": ["H. Fayed"],
+    "dob": "1975-02-28",
+    "nationality": "Zandaria",
+    "listType": "Fictional Consolidated Sanctions List",
+    "reason": "Illicit oil trading"
+  },
+  {
+    "id": "SDN-3010",
+    "name": "Mei Lin",
+    "aliases": ["Lin Mei"],
+    "dob": "1992-06-17",
+    "nationality": "San Marcos",
+    "listType": "Cybercrime Sanctions List",
+    "reason": "Cryptocurrency laundering"
+  },
+  {
+    "id": "SDN-3011",
+    "name": "Omar Tariq",
+    "aliases": ["O. Tariq"],
+    "dob": "1980-10-05",
+    "nationality": "Republic of Veltoria",
+    "listType": "Narcotics Trafficking List",
+    "reason": "Smuggling operations"
+  },
+  {
+    "id": "SDN-3012",
+    "name": "Sofia Ivanova",
+    "aliases": ["S. Ivanova", "Sonya Ivanova"],
+    "dob": "1972-03-09",
+    "nationality": "Northern Adellia",
+    "listType": "Global Magnitsky List",
+    "reason": "Judicial corruption"
+  },
+  {
+    "id": "SDN-3013",
+    "name": "Tariq Mansour",
+    "aliases": ["T. Mansour"],
+    "dob": "1968-12-20",
+    "nationality": "Kestonia",
+    "listType": "Terrorism Financing List",
+    "reason": "Weapons procurement"
+  }
+]

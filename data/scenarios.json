@@ -1,0 +1,66 @@
+[
+  {
+    "id": "suspicious-wire-transfer",
+    "title": "Suspicious International Wire Transfer",
+    "topic_tag": "wire transfer red flags STR",
+    "description": "Customer initiated a large, unexpected outbound transfer to a new beneficiary.",
+    "details": [
+      { "label": "Customer Account Age", "value": "4 years" },
+      { "label": "Typical Transfer Amount", "value": "₹5,000 - ₹10,000" },
+      { "label": "Current Request", "value": "Wire transfer of ₹4,00,000 to a new international beneficiary" },
+      { "label": "Additional Notes", "value": "Customer requested the transfer be processed quickly and discreetly" }
+    ],
+    "options": [
+      { "id": "approve", "label": "Approve the transfer as requested" },
+      { "id": "escalate", "label": "Escalate to compliance and file an STR" },
+      { "id": "verify", "label": "Contact the customer directly to verify before proceeding" }
+    ]
+  },
+  {
+    "id": "kyc-mismatch",
+    "title": "KYC Document Mismatch",
+    "topic_tag": "KYC mismatch document verification Acceptable Identity",
+    "description": "A new customer has provided identification with a different name spelling than their proof of address.",
+    "details": [
+      { "label": "Identity Document", "value": "Passport showing name 'Rajesh K. Sharma'" },
+      { "label": "Proof of Address", "value": "Electricity bill showing name 'Rajesh Kumar Sarma'" },
+      { "label": "Document Age", "value": "Utility bill is 2 months old" },
+      { "label": "Customer Explanation", "value": "Customer claims it is a typo by the utility company" }
+    ],
+    "options": [
+      { "id": "approve", "label": "Accept the documents and open the account" },
+      { "id": "secondary", "label": "Request a secondary supplemental identity document" },
+      { "id": "escalate", "label": "Reject the application immediately and file an STR" }
+    ]
+  },
+  {
+    "id": "loan-fraud-detection",
+    "title": "High-Risk Loan Application",
+    "topic_tag": "loan application red flags",
+    "description": "An applicant has requested a high-value loan but their stated income seems inconsistent with their account history.",
+    "details": [
+      { "label": "Loan Amount Requested", "value": "₹25,00,000" },
+      { "label": "Stated Annual Income", "value": "₹40,00,000" },
+      { "label": "Account History", "value": "Monthly deposits average only ₹50,000" },
+      { "label": "Additional Notes", "value": "Applicant is rushing the process and accepted the highest interest rate without question" }
+    ],
+    "options": [
+      { "id": "verify", "label": "Contact employer to verify the stated income" },
+      { "id": "approve", "label": "Approve the loan due to high stated income" },
+      { "id": "escalate", "label": "Escalate to compliance immediately for suspected fraud" }
+    ]
+  },
+  {
+    "id": "sanctions-entity-match",
+    "type": "sanctions-screening",
+    "title": "Cross-Border Wire — Sanctions Screening",
+    "topic_tag": "sanctions screening watchlist name matching false positive",
+    "description": "A customer is sending an international wire transfer. Before processing, the receiving party's name must be screened against the sanctions watchlist.",
+    "transactionSubject": {
+      "name": "Vladmir Petrof",
+      "dob": "1978-03-14",
+      "nationality": "Republic of Veltoria",
+      "transactionContext": "Outbound wire transfer of ₹18,50,000 to a beneficiary account in a higher-risk jurisdiction."
+    }
+  }
+]
